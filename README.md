@@ -67,37 +67,9 @@ The SinhalaSafe translations, transliterations and annotations are released unde
 
 ## Citation
 
-If you use SinhalaSafe, please cite:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
-```bibtex
-@inproceedings{kumarasingha2027sinhalasafe,
-  title     = {SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala},
-  author    = {Kumarasingha, K.M.S.S. and Sameepa, W.B.S. and Palliyaguru, B.C. and Hansana, M.M.S.M. and Jayathilake, R.M.D. and Kithulwatta, W.M.C.J.T. and Watabe, Kohei},
-  year      = {2027},
-  note      = {Under review}
-}
-```
-
-Please also cite the source datasets:
-
-```bibtex
-@inproceedings{mazeika2024harmbench,
-  title     = {{HarmBench}: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal},
-  author    = {Mazeika, Mantas and Phan, Long and Yin, Xuwang and Zou, Andy and Wang, Zifan and Mu, Norman and Sakhaee, Elham and Li, Nathaniel and Basart, Steven and Li, Bo and Forsyth, David and Hendrycks, Dan},
-  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
-  series    = {Proceedings of Machine Learning Research},
-  volume    = {235},
-  pages     = {35181--35224},
-  year      = {2024}
-}
-
-@inproceedings{souly2024strongreject,
-  title     = {A {StrongREJECT} for Empty Jailbreaks},
-  author    = {Souly, Alexandra and Lu, Qingyuan and Bowen, Dillon and Trinh, Tu and Hsieh, Elvis and Pandey, Sana and Abbeel, Pieter and Svegliato, Justin and Emmons, Scott and Watkins, Olivia and Toyer, Sam},
-  booktitle = {Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track},
-  year      = {2024}
-}
-```
+Use the "Cite this repository" button on GitHub or `CITATION.cff`. Please also cite HarmBench and StrongREJECT, which are listed in `CITATION.cff`.
 
 ## Contact
 
