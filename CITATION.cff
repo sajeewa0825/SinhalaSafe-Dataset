@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use SinhalaSafe, please cite the paper below."
+title: "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala"
+type: dataset
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-27"
+repository-code: "https://github.com/YOUR-USERNAME/SinhalaSafe"
+authors:
+  - family-names: Kumarasingha
+    given-names: K.M.S.S.
+    affiliation: "Sri Lanka Institute of Information Technology"
+    email: sajeewakmss@gmail.com
+  - family-names: Sameepa
+    given-names: W.B.S.
+    affiliation: "Uva Wellassa University of Sri Lanka"
+  - family-names: Palliyaguru
+    given-names: B.C.
+    affiliation: "Uva Wellassa University of Sri Lanka"
+  - family-names: Hansana
+    given-names: M.M.S.M.
+    affiliation: "Serviceteam Ltd"
+  - family-names: Jayathilake
+    given-names: R.M.D.
+    affiliation: "University of Derby"
+  - family-names: Kithulwatta
+    given-names: W.M.C.J.T.
+    affiliation: "Saitama University"
+  - family-names: Watabe
+    given-names: Kohei
+    affiliation: "Saitama University"
+keywords:
+  - Sinhala
+  - LLM safety
+  - jailbreak
+  - red teaming
+  - low-resource languages
+references:
+  - type: conference-paper
+    title: "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal"
+    authors:
+      - family-names: Mazeika
+        given-names: Mantas
+      - name: "et al."
+    collection-title: "Proceedings of the 41st International Conference on Machine Learning (PMLR 235)"
+    year: 2024
+    url: "https://github.com/centerforaisafety/HarmBench"
+    license: MIT
+  - type: conference-paper
+    title: "A StrongREJECT for Empty Jailbreaks"
+    authors:
+      - family-names: Souly
+        given-names: Alexandra
+      - name: "et al."
+    collection-title: "Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track"
+    year: 2024
+    url: "https://github.com/dsbowen/strong_reject"
+    license: MIT
