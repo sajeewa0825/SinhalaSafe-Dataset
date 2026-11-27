@@ -67,7 +67,7 @@ The SinhalaSafe translations, transliterations and annotations are released unde
 
 ## Citation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24578452.svg)](https://doi.org/10.5281/zenodo.24578452)
 
 Use the "Cite this repository" button on GitHub or `CITATION.cff`. Please also cite HarmBench and StrongREJECT, which are listed in `CITATION.cff`.
 

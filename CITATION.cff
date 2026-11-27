@@ -5,10 +5,10 @@ type: dataset
 license: MIT
 version: "1.0.0"
 date-released: "2026-11-27"
-doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24578452"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
+    value: "10.5281/zenodo.24578452"
     description: "Zenodo archive of this repository"
 repository-code: "https://github.com/YOUR-USERNAME/SinhalaSafe"
 authors:
