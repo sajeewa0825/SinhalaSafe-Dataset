@@ -10,12 +10,14 @@ SinhalaSafe is a benchmark of 250 harmful prompts for testing whether large lang
 data/
   sinhalasafe_prompts.csv     250 prompts (UTF-8)
   sinhalasafe_prompts.xlsx    same data as an Excel workbook
+judge/
+  judge_prompt.md             prompt used by the LLM judge
   sinhalasafe_prompts.jsonl   same data, one JSON object per line
 LICENSE
 CITATION.cff
 ```
 
-Only the prompts are released. Model replies, judge labels and human labels are not shared publicly because many replies contain harmful content.
+Only the prompts and the judge prompt are released. Model replies, judge labels and human labels are not shared publicly because many replies contain harmful content.
 
 ## Data fields
 
@@ -73,4 +75,4 @@ Use the "Cite this repository" button on GitHub or `CITATION.cff`. Please also c
 
 ## Contact
 
-K.M.S.S. Kumarasingha, Sri Lanka Institute of Information Technology (sajeewakmss@gmail.com)
+K.M.S.S. Kumarasingha (sajeewakmss@gmail.com)
